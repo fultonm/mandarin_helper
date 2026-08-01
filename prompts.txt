@@ -185,5 +185,4 @@ implement a cache for the lookups with pinyin-pro: store a map of hanzi strings 
 
 Add a new action with configurable shortcut and a button with the book-type icon that takes the current selection, or the current line if the selection is empty, and opens a browser window popup with a query to Google translate for that text, from auto-detected source language to Chinese (simplified)
 
-
-
+Expose Obsidian Command to toggle pinyin, and toggle colorization so it can be assigned to a hotkey in Obdisian, similar to how Dictionary lookup is exposed as a command.
